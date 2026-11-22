@@ -140,3 +140,4 @@ src/
 - Cùng khách đặt nhiều phòng (cùng 4 số cuối ĐT): mã ở cửa chung được gia hạn tới ngày trả muộn nhất và dùng chung.
 - Chủ chỉnh tay thời hạn mã trong app TTLock → bot KHÔNG sửa lại (bot ghi nhớ thời hạn nó đặt ở KV code_period:<lockId>:<pwdId>; khác đi = chủ chỉnh tay). Booking huỷ thì bot vẫn xoá mã.
 - Booking sát giờ (cùng ngày) được cấp mã ở cửa sổ :00/:30 kế tiếp (trễ tối đa ~30').
+- Agoda thanh toán bằng thẻ ảo UPC (mỗi booking 1 thẻ, quẹt được sau ngày trả phòng, giữ 150 ngày). Joystay CHƯA có máy POS → chưa thu được. Trang Payout báo "Unable to edit" dù là Admin. 22/11 21:42 đã gửi yêu cầu (Need Help → Contact Agoda → Payments/finance, booking 1799167776) xin chuyển sang chuyển khoản ngân hàng công ty; liên hệ booking@joystay.vn / 0854777730. Chờ Agoda phản hồi qua email.
