@@ -145,5 +145,5 @@ src/
 ### 25/11/2026 – Sửa listing Matcha 401
 - Airbnb 1810972334753350554: loại hình cho thuê đổi Phòng → Toàn bộ nhà (căn hộ, cả tầng 4 riêng, chỉ chung cửa vào nhà).
 - Tiện nghi: bỏ "đỗ xe miễn phí trong khuôn viên" và "đỗ xe ngoài khuôn viên có thu phí"; giữ "đỗ xe miễn phí gần đó"; ghi rõ "bãi xe riêng miễn phí cách ~50 m" ở mục Tiện nghi khách có quyền sử dụng.
-- Giá thống nhất 1.290.000đ/đêm: PMS 401 pricePerNight = weekend = 1.290.000 (đã xoá giá áp riêng 25–30/11); Agoda Matcha 1–31/12 = 1.290.000 (sell inclusive).
-- Còn lại: team sửa poster (1.49M) + bài Facebook về 1.290.000đ.
+- Giá thống nhất 1.450.000đ/đêm (chủ chốt lại tối 25/11, khuyến mãi áp sau): PMS 401 pricePerNight = weekend = 1.450.000 (đã xoá giá áp riêng 25–30/11); Agoda Matcha 1–31/12 = 1.450.000 (sell inclusive).
+- Còn lại: team sửa poster (1.49M) + bài Facebook về 1.450.000đ.
