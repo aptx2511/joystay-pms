@@ -147,3 +147,9 @@ src/
 - Tiện nghi: bỏ "đỗ xe miễn phí trong khuôn viên" và "đỗ xe ngoài khuôn viên có thu phí"; giữ "đỗ xe miễn phí gần đó"; ghi rõ "bãi xe riêng miễn phí cách ~50 m" ở mục Tiện nghi khách có quyền sử dụng.
 - Giá thống nhất 1.450.000đ/đêm (chủ chốt lại tối 25/11, khuyến mãi áp sau): PMS 401 pricePerNight = weekend = 1.450.000 (đã xoá giá áp riêng 25–30/11); Agoda Matcha 1–31/12 = 1.450.000 (sell inclusive).
 - Còn lại: team sửa poster (1.49M) + bài Facebook về 1.450.000đ.
+
+### 29/11/2026 – Review Airbnb + listing
+- Đã trả lời công khai 5 review: Larry 5★ (201), Lieu 4★ (101 – chăn có mùi, hứa sấy kỹ + kiểm tra mùi trước khi trải giường), Kate 5★, Donald 5★ (101), Myron 3★ (301 – lối vào chung với cửa hàng tầng trệt).
+- Thêm câu "Shared entrance: ground floor is a local shop…" vào mục "Các thông tin khác cần lưu ý" của cả 7 listing Airbnb (Matcha thêm "Stairs only").
+- Parisian và Matcha trước đó để trống mục này (thiếu khối lưu ý chuẩn: cầu thang, đối diện trường học, gửi CCCD, cấm hút thuốc).
+- Agoda: đã chuyển sang nhận tiền bằng chuyển khoản ngân hàng (không còn UPC), thanh toán 30 ngày sau check-out.
