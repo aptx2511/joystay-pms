@@ -153,3 +153,9 @@ src/
 - Thêm câu "Shared entrance: ground floor is a local shop…" vào mục "Các thông tin khác cần lưu ý" của cả 7 listing Airbnb (Matcha thêm "Stairs only").
 - Parisian và Matcha trước đó để trống mục này (thiếu khối lưu ý chuẩn: cầu thang, đối diện trường học, gửi CCCD, cấm hút thuốc).
 - Agoda: đã chuyển sang nhận tiền bằng chuyển khoản ngân hàng (không còn UPC), thanh toán 30 ngày sau check-out.
+
+### 03/12/2026 – Doanh thu T11 (sổ Google Sheet "Sổ Quản lý Lưu trú Theo Tháng")
+- T11 = 75.666.685đ: Airbnb 71.352.714 (khớp báo cáo thu nhập T11, ghi theo ngày chi trả) + Booking.com 2.448.000 (giá 2.880.000 - hoa hồng 432.000) + Agoda 1.865.971 (base rate).
+- Giảm trừ Airbnb T11: Hugh Nguyen -10.107.390 (rút ngắn), Louise Patterson -1.690.000 (khách đòi trả phòng). Cierra Merz -2.757.543 Airbnb trừ 02/12 → ghi vào khối T12.
+- Airbnb T11 chi trả vào 2 tài khoản: TK công ty 36,8tr và TK cá nhân 34,5tr; Agoda cũng đang trả về TK cá nhân. Cần chuyển hết về TK công ty để xuất hóa đơn.
+- Airbnb: đã sửa địa chỉ đăng ký doanh nghiệp theo GPKD (382/23 NTMK, P. Bàn Cờ), chờ xác minh. Booking: địa chỉ chỗ nghỉ vẫn 245/43F Nguyễn Trãi – cần liên hệ Booking sửa.
