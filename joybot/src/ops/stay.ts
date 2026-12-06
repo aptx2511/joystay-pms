@@ -43,10 +43,11 @@ function guestCodeMessage(p: Pending, code: string) {
     `It opens the ${entranceEn()} and your room door, valid from 12:00 ${ddmm(p.checkIn)} to 12:00 ${ddmm(p.checkOut)}. Check-in from 15:00.`,
     `Address: 382/23 Nguyễn Thị Minh Khai, Ward 5, District 3, HCMC — https://maps.app.goo.gl/1dreN6KLAHZEqRuc6`,
     `To unlock: touch the keypad to wake it, enter ${code} then press #.`,
+    `Motorbike parking: 382/8 Nguyễn Thị Minh Khai — the iron gate right next to Darkside café (1-minute walk); the same code ${code} + # opens the parking gate.`,
     ...(p.portalUrl ? [`Your stay page (check-in guide${p.payDue ? `, bank-transfer QR for ${p.payDue.toLocaleString("vi-VN")} VND` : ""}): ${p.portalUrl}`] : []),
     `Payment: cash or bank transfer only (card payment is not available). Hotline/WhatsApp: 0898 888 457.`,
     ``,
-    `Mã cửa phòng ${p.roomNo}${fl ? ` (${fl.split(" / ")[1]}, chỉ có thang bộ)` : ""}: ${code} — mở ${entranceVi().toLowerCase()} và cửa phòng, hiệu lực 12:00 ${ddmm(p.checkIn)} → 12:00 ${ddmm(p.checkOut)}. Nhận phòng từ 15:00. Thanh toán tiền mặt hoặc chuyển khoản (không quẹt thẻ).`,
+    `Mã cửa phòng ${p.roomNo}${fl ? ` (${fl.split(" / ")[1]}, chỉ có thang bộ)` : ""}: ${code} — mở ${entranceVi().toLowerCase()} và cửa phòng, hiệu lực 12:00 ${ddmm(p.checkIn)} → 12:00 ${ddmm(p.checkOut)}. Nhận phòng từ 15:00. Gửi xe máy: bãi 382/8 Nguyễn Thị Minh Khai (cửa sắt cạnh quán cà phê Darkside), mở bằng cùng mã ${code} + #. Thanh toán tiền mặt hoặc chuyển khoản (không quẹt thẻ).`,
   ].join("\n");
 }
 

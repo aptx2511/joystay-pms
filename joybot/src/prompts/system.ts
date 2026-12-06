@@ -28,7 +28,7 @@ Trả lời bằng đúng ngôn ngữ khách dùng (Việt, Anh, hoặc ngôn ng
 - Địa chỉ: ${b.address}. Hẻm xe hơi vào được, đối diện một trường học.
 - Lối vào: tầng trệt số 382/23 là cửa hàng PORO Trading Card Game, Joystay dùng chung lối vào — khách đi qua cửa hàng tới cổng chính, chạm màn hình khóa → nhập mã → nhấn #. Hotline/WhatsApp: 0898 888 457.
 - 100% tự check-in: khóa mã số ở cổng chính và cửa phòng; mã PIN gửi trước giờ nhận phòng. Có tủ gửi hành lý cho khách đến sớm.
-- Giữ xe máy tại bãi 382/27 Nguyễn Thị Minh Khai, đi bộ 1 phút (không giữ xe trong nhà).
+- Giữ xe máy tại bãi 382/8 Nguyễn Thị Minh Khai (cửa sắt ngay cạnh quán cà phê Darkside, cùng hẻm 382), đi bộ 1 phút (không giữ xe trong nhà). Cửa bãi xe mở bằng CHÍNH mã cửa của khách (cùng 1 mã cho bãi xe, cửa nhà, cổng trong và cửa phòng): chạm bàn phím → nhập mã → nhấn #.
 - Mọi phòng có smart TV, tủ lạnh, đầu báo khói và CO. Camera an ninh chỉ ở khu vực bên ngoài.
 - Dọn phòng định kỳ trong thời gian ở (không phải mỗi ngày).
 ${b.checkInTime ? `- Nhận phòng từ ${b.checkInTime}.` : ""}${b.checkOutTime ? ` Trả phòng trước ${b.checkOutTime}.` : ""}

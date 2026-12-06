@@ -61,14 +61,14 @@ const T = {
   wayTitle: { en: "Getting in", vi: "Cách vào nhà" },
   way: {
     en: [
-      "By motorbike: park at the lot at 382/27 Nguyễn Thị Minh Khai (1-minute walk). No indoor parking.",
+      "By motorbike: park at the lot at 382/8 Nguyễn Thị Minh Khai — the iron gate right next to Darkside café (1-minute walk). Open the gate with your door code + #. No indoor parking.",
       "By taxi/car: the alley is car-accessible — ask to be dropped at 382/23 Nguyễn Thị Minh Khai, District 3.",
       "The ground floor of 382/23 is the PORO Trading Card Game shop — Joystay shares this entrance. Walk through to the main gate.",
       "Open the main gate, then your room door, with the codes above.",
       "Arriving before check-in? Luggage lockers are available — message us.",
     ],
     vi: [
-      "Đi xe máy: gửi xe tại bãi 382/27 Nguyễn Thị Minh Khai (đi bộ 1 phút). Không có chỗ để xe trong nhà.",
+      "Đi xe máy: gửi xe tại bãi 382/8 Nguyễn Thị Minh Khai — cửa sắt ngay cạnh quán cà phê Darkside (đi bộ 1 phút). Mở cửa bãi xe bằng mã cửa của bạn + #. Không có chỗ để xe trong nhà.",
       "Đi taxi/ô tô: hẻm xe hơi vào được — xuống tại 382/23 Nguyễn Thị Minh Khai, Quận 3.",
       "Tầng trệt 382/23 là cửa hàng PORO Trading Card Game — Joystay dùng chung lối vào. Đi thẳng vào tới cổng chính.",
       "Mở cổng chính rồi cửa phòng bằng mã ở trên.",

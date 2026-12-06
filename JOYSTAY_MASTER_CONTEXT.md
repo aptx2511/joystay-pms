@@ -159,3 +159,8 @@ src/
 - Giảm trừ Airbnb T11: Hugh Nguyen -10.107.390 (rút ngắn), Louise Patterson -1.690.000 (khách đòi trả phòng). Cierra Merz -2.757.543 Airbnb trừ 02/12 → ghi vào khối T12.
 - Airbnb T11 chi trả vào 2 tài khoản: TK công ty 36,8tr và TK cá nhân 34,5tr; Agoda cũng đang trả về TK cá nhân. Cần chuyển hết về TK công ty để xuất hóa đơn.
 - Airbnb: đã sửa địa chỉ đăng ký doanh nghiệp theo GPKD (382/23 NTMK, P. Bàn Cờ), chờ xác minh. Booking: địa chỉ chỗ nghỉ vẫn 245/43F Nguyễn Trãi – cần liên hệ Booking sửa.
+
+### 06/12/2026 — Đổi bãi gửi xe sang 382/8
+- Bãi gửi xe máy mới: 382/8 Nguyễn Thị Minh Khai — cửa sắt ngay cạnh quán cà phê Darkside (thay 382/27). Khoá cửa bãi xe = TTLock "cửa bãi xe" S534_0d811e (lockId 36788936), bộ phát "bai xe" (wifi Darkside) đang trực tuyến.
+- Đã đổi: poster public/guide/parking.jpg (trang lưu trú khách), dòng gửi xe trong trang /s/[token], system prompt JoyBot, tin mã cửa gửi khách (guestCodeMessage) thêm dòng gửi xe + "cùng mã + #".
+- Mã dùng chung: đã chạy sẵn từ 21/11 — cùng 1 mã 4 số cho bãi xe + cửa nhà + cổng trong + cửa phòng (kiểm tra 06/12: các booking đã cấp mã đều có đủ 4 cửa, cùng 1 mã).
